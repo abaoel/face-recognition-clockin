@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Next.js
+.next
+out
+build
+next-env.d.ts
+
+# Production
+*.tsbuildinfo
+
+# Misc
+.DS_Store
+*.pem
+.env*
+!.env.example
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+
+# face-api.js model weights (binary, ~6.5 MB total — fetched manually)
+public/face-models/tiny_face_detector_model-shard1
+public/face-models/tiny_face_detector_model-weights_manifest.json
+public/face-models/face_landmark_68_tiny_model-shard1
+public/face-models/face_landmark_68_tiny_model-weights_manifest.json
+public/face-models/face_recognition_model-shard1
+public/face-models/face_recognition_model-shard2
+public/face-models/face_recognition_model-weights_manifest.json
